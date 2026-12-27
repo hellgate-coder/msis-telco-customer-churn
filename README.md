@@ -12,7 +12,7 @@ Which machine-learning model best identifies telecom customers who are likely to
 
 ## Dataset
 
-`WA_Fn-UseC_-Telco-Customer-Churn.csv`: 7,043 customers and 21 columns. After removing 11 customers with a blank `TotalCharges` (all had tenure 0, so they had not yet been billed), 7,032 records remain. The churn rate is 26.6% after cleaning.
+`telco-customer-churn-dataset.csv`: 7,043 customers and 21 columns. After removing 11 customers with a blank `TotalCharges` (all had tenure 0, so they had not yet been billed), 7,032 records remain. The churn rate is 26.6% after cleaning.
 
 ## Method
 
@@ -101,19 +101,19 @@ Which machine-learning model best identifies telecom customers who are likely to
 
 ## Files
 
-- `Telco_Churn_Analysis.ipynb`: the full pipeline, from cleaning to figures
-- `Telco_Churn_Research_Paper_corrected.docx`: the written paper, with numeric corrections listed in `CORRECTIONS.md`
-- `WA_Fn-UseC_-Telco-Customer-Churn.csv`: the dataset
-- `results.csv`: test-set metrics and confusion-matrix counts
-- `rf_importance.csv`: Random Forest feature importances
-- `info.json`: dataset and split summary
+- `telco-customer-churn.ipynb`: the full pipeline, from cleaning to figures
+- `telco-customer-churn-paper.docx`: the written paper, with numeric corrections listed in `CORRECTIONS.md`
+- `telco-customer-churn-dataset.csv`: the dataset
+- `telco-churn-results.csv`: test-set metrics and confusion-matrix counts
+- `telco-churn-rf-importance.csv`: Random Forest feature importances
+- `telco-churn-info.json`: dataset and split summary
 - `figs/`: confusion matrices, ROC curves, and feature-importance chart
 
 ## Running it
 
 ```bash
 pip install pandas numpy scikit-learn matplotlib jupyter
-jupyter notebook Telco_Churn_Analysis.ipynb
+jupyter notebook telco-customer-churn.ipynb
 ```
 
 The notebook reads the CSV from the same folder and saves figures to `figs/`.
