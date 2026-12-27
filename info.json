@@ -1,0 +1,15 @@
+{
+ "raw_rows": 7043,
+ "raw_cols": 21,
+ "churn_rate_raw": 0.2653698707936959,
+ "totalcharges_blank_raw": 11,
+ "missing_after_coerce": 11,
+ "tenure0_rows": 11,
+ "clean_rows": 7032,
+ "churn_rate_clean": 0.26578498293515357,
+ "n_features": 40,
+ "train_n": 5625,
+ "test_n": 1407,
+ "train_churn": 0.2657777777777778,
+ "test_churn": 0.2658137882018479
+}
